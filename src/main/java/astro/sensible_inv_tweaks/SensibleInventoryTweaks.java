@@ -49,6 +49,8 @@ public class SensibleInventoryTweaks implements ModInitializer {
 			builder.registerPotionRecipe(ModPotions.HASTE, Items.FERMENTED_SPIDER_EYE, ModPotions.MINING_FATIGUE);
 			builder.registerPotionRecipe(ModPotions.LONG_HASTE, Items.FERMENTED_SPIDER_EYE, ModPotions.LONG_MINING_FATIGUE);
 			builder.registerPotionRecipe(ModPotions.STRONG_HASTE, Items.FERMENTED_SPIDER_EYE, ModPotions.STRONG_MINING_FATIGUE);
+
+			builder.registerPotionRecipe(Potions.AWKWARD, ModItems.ECTOPLASM, Potions.INVISIBILITY);
 		});
 		CompostingChanceRegistry.INSTANCE.add(ModBlocks.APPLE_SACK, 1.0F);
 		CompostingChanceRegistry.INSTANCE.add(ModBlocks.CARROT_SACK, 1.0F);

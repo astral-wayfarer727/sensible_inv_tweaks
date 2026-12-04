@@ -93,11 +93,13 @@ public class SensibleInventoryModelProvider extends FabricModelProvider {
         packedIcePool.stairs(ModBlocks.CUT_PACKED_ICE_STAIRS);
         packedIcePool.slab(ModBlocks.CUT_PACKED_ICE_SLAB);
         packedIcePool.wall(ModBlocks.CUT_PACKED_ICE_WALL);
+        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.CHISELED_PACKED_ICE);
 
         BlockStateModelGenerator.BlockTexturePool blueIcePool = blockStateModelGenerator.registerCubeAllModelTexturePool(ModBlocks.CUT_BLUE_ICE);
         blueIcePool.stairs(ModBlocks.CUT_BLUE_ICE_STAIRS);
         blueIcePool.slab(ModBlocks.CUT_BLUE_ICE_SLAB);
         blueIcePool.wall(ModBlocks.CUT_BLUE_ICE_WALL);
+        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.CHISELED_BLUE_ICE);
 
         //Misc
         blockStateModelGenerator.registerGlassAndPane(ModBlocks.FRAMED_GLASS, ModBlocks.FRAMED_GLASS_PANE);
@@ -123,5 +125,6 @@ public class SensibleInventoryModelProvider extends FabricModelProvider {
         itemModelGenerator.register(ModItems.CRAB_SPAWN_EGG, Models.GENERATED);
 
         itemModelGenerator.register(ModItems.GOLDEN_POTATO, Models.GENERATED);
+        itemModelGenerator.register(ModItems.ECTOPLASM, Models.GENERATED);
     }
 }

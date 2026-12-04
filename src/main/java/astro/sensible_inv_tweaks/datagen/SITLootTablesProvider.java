@@ -81,5 +81,16 @@ public class SITLootTablesProvider extends FabricBlockLootTableProvider {
         addDrop(ModBlocks.MELON_SEED_SACK);
         addDrop(ModBlocks.POTATO_SACK);
         addDrop(ModBlocks.PUMPKIN_SEED_SACK);
+
+        addDrop(ModBlocks.CUT_PACKED_ICE);
+        addDrop(ModBlocks.CUT_PACKED_ICE_STAIRS);
+        addDrop(ModBlocks.CUT_PACKED_ICE_SLAB);
+        addDrop(ModBlocks.CUT_PACKED_ICE_WALL);
+        addDrop(ModBlocks.CHISELED_PACKED_ICE);
+        addDrop(ModBlocks.CUT_BLUE_ICE);
+        addDrop(ModBlocks.CUT_BLUE_ICE_STAIRS);
+        addDrop(ModBlocks.CUT_BLUE_ICE_SLAB);
+        addDrop(ModBlocks.CUT_BLUE_ICE_WALL);
+        addDrop(ModBlocks.CHISELED_BLUE_ICE);
     }
 }

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:water_bucket",
+    "sensible_inv_tweaks:ectoplasm"
+  ],
+  "result": {
+    "id": "minecraft:ghast_tear",
+    "count": 3
+  }
+}

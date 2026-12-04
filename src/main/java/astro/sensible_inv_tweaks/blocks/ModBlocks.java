@@ -219,6 +219,8 @@ public class ModBlocks {
             SlabBlock::new, Block.Settings.copy(CUT_PACKED_ICE));
     public static WallBlock CUT_PACKED_ICE_WALL = (WallBlock) register("cut_packed_ice_wall",
             WallBlock::new, Block.Settings.copy(CUT_PACKED_ICE));
+    public static Block CHISELED_PACKED_ICE = register("chiseled_packed_ice",
+            Block::new, AbstractBlock.Settings.create().mapColor(MapColor.PALE_PURPLE).requiresTool().slipperiness(0.98F).strength(0.5F).sounds(BlockSoundGroup.GLASS));
 
 
     public static Block CUT_BLUE_ICE = register("cut_blue_ice",
@@ -230,6 +232,8 @@ public class ModBlocks {
             SlabBlock::new, Block.Settings.copy(CUT_BLUE_ICE));
     public static WallBlock CUT_BLUE_ICE_WALL = (WallBlock) register("cut_blue_ice_wall",
             WallBlock::new, Block.Settings.copy(CUT_BLUE_ICE));
+    public static Block CHISELED_BLUE_ICE = register("chiseled_blue_ice",
+            Block::new, AbstractBlock.Settings.create().mapColor(MapColor.PALE_PURPLE).requiresTool().strength(2.8F).slipperiness(0.989F).sounds(BlockSoundGroup.GLASS));
 
     //Redstone Lamp Variants
     public static final Block OCHRE_REDSTONE_LAMP = register("ochre_redstone_lamp",
@@ -330,11 +334,13 @@ public class ModBlocks {
             entries.addAfter(ModBlocks.CUT_PACKED_ICE, ModBlocks.CUT_PACKED_ICE_STAIRS);
             entries.addAfter(ModBlocks.CUT_PACKED_ICE_STAIRS, ModBlocks.CUT_PACKED_ICE_SLAB);
             entries.addAfter(ModBlocks.CUT_PACKED_ICE_SLAB, ModBlocks.CUT_PACKED_ICE_WALL);
+            entries.addAfter(ModBlocks.CUT_PACKED_ICE_WALL, ModBlocks.CHISELED_PACKED_ICE);
 
             entries.addAfter(Blocks.CUT_RED_SANDSTONE_SLAB, ModBlocks.CUT_BLUE_ICE);
             entries.addAfter(ModBlocks.CUT_BLUE_ICE, ModBlocks.CUT_BLUE_ICE_STAIRS);
             entries.addAfter(ModBlocks.CUT_BLUE_ICE_STAIRS, ModBlocks.CUT_BLUE_ICE_SLAB);
             entries.addAfter(ModBlocks.CUT_BLUE_ICE_SLAB, ModBlocks.CUT_BLUE_ICE_WALL);
+            entries.addAfter(ModBlocks.CUT_BLUE_ICE_WALL, ModBlocks.CHISELED_BLUE_ICE);
         });
         ItemGroupEvents.modifyEntriesEvent(ItemGroups.FUNCTIONAL).register(entries -> {
             entries.addAfter(Blocks.PEARLESCENT_FROGLIGHT, ModBlocks.BLAZE_PILLAR);

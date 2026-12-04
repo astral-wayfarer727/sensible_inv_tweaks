@@ -1,0 +1,12 @@
+{
+  "match": {
+    "items": [
+      "sensible_inv_tweaks:blaze_pillar",
+      "sensible_inv_tweaks:glistering_melon",
+      "sensible_inv_tweaks:glowstick_item"
+    ]
+  },
+  "luminance": {
+    "type": "block_self"
+  }
+}

@@ -77,7 +77,8 @@ public class ModItems {
     //Potion Ingredient
     public static Item GOLDEN_POTATO = register("golden_potato", Item::new, new Item.Settings().food(ModFoodComponents.GOLDEN_POTATO));
 
-    //Glowstick
+    //Misc
+    public static Item ECTOPLASM = register("ectoplasm", Item::new, new Item.Settings());
     public static Item GLOWSTICK = register("glowstick_item", (properties) -> new VerticallyAttachableBlockItem(ModBlocks.GLOWSTICK, ModBlocks.WALL_GLOWSTICK, Direction.DOWN, properties), new Item.Settings());
 
     public static void registerItems() {
@@ -106,6 +107,7 @@ public class ModItems {
         });
 
         ItemGroupEvents.modifyEntriesEvent(ItemGroups.INGREDIENTS).register(entries -> {
+            entries.addBefore(Items.PHANTOM_MEMBRANE, ModItems.ECTOPLASM);
             entries.addAfter(Items.GOLDEN_CARROT, ModItems.GOLDEN_POTATO);
             entries.addAfter(Items.RAW_IRON, ModItems.RAW_CARBON_IRON);
             entries.addAfter(Items.IRON_INGOT, ModItems.STEEL_INGOT);

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#",
+    "#"
+  ],
+  "key": {
+    "#": "sensible_inv_tweaks:cut_blue_ice_slab"
+  },
+  "result": {
+    "id": "sensible_inv_tweaks:chiseled_blue_ice"
+  }
+}

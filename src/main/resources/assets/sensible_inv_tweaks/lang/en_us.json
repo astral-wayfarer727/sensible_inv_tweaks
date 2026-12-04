@@ -27,6 +27,7 @@
   "item.minecraft.tipped_arrow.effect.mining_fatigue": "Arrow of Mining Fatigue",
 
   "item.sensible_inv_tweaks.glowstick_item": "Glowstick",
+  "item.sensible_inv_tweaks.ectoplasm": "Ectoplasm",
 
   "block.sensible_inv_tweaks.raw_carbon_iron_block": "Block of Raw Carbon Iron",
   "block.sensible_inv_tweaks.steel_block": "Block of Steel",
@@ -104,20 +105,22 @@
   "block.sensible_inv_tweaks.apple_sack": "Sack of Apples",
   "block.sensible_inv_tweaks.glistering_melon": "Glistering Melon",
 
-  "block.sensible_inv_tweaks.packed_snow": "Packed Snow",
-  "block.sensible_inv_tweaks.packed_snow_stairs": "Packed Snow Stairs",
-  "block.sensible_inv_tweaks.packed_snow_slab": "Packed Snow Slab",
-  "block.sensible_inv_tweaks.packed_snow_wall": "Packed Snow Wall",
+  "block.sensible_inv_tweaks.packed_snow": "Snow Bricks",
+  "block.sensible_inv_tweaks.packed_snow_stairs": "Snow Brick Stairs",
+  "block.sensible_inv_tweaks.packed_snow_slab": "Snow Brick Slab",
+  "block.sensible_inv_tweaks.packed_snow_wall": "Snow Brick Wall",
 
-  "block.sensible_inv_tweaks.cut_packed_ice": "Cut Packed Ice",
-  "block.sensible_inv_tweaks.cut_packed_ice_stairs": "Cut Packed Ice Stairs",
-  "block.sensible_inv_tweaks.cut_packed_ice_slab": "Cut Packed Ice Slab",
-  "block.sensible_inv_tweaks.cut_packed_ice_wall": "Cut Packed Ice Wall",
+  "block.sensible_inv_tweaks.cut_packed_ice": "Packed Ice Bricks",
+  "block.sensible_inv_tweaks.cut_packed_ice_stairs": "Packed Ice Brick Stairs",
+  "block.sensible_inv_tweaks.cut_packed_ice_slab": "Packed Ice Brick Slab",
+  "block.sensible_inv_tweaks.cut_packed_ice_wall": "Packed Ice Brick Wall",
+  "block.sensible_inv_tweaks.chiseled_packed_ice": "Chiseled Packed Ice",
 
-  "block.sensible_inv_tweaks.cut_blue_ice": "Cut Blue Ice",
-  "block.sensible_inv_tweaks.cut_blue_ice_stairs": "Cut Blue Ice Stairs",
-  "block.sensible_inv_tweaks.cut_blue_ice_slab": "Cut Blue Ice Slab",
-  "block.sensible_inv_tweaks.cut_blue_ice_wall": "Cut Blue Ice Wall",
+  "block.sensible_inv_tweaks.cut_blue_ice": "Blue Ice Bricks",
+  "block.sensible_inv_tweaks.cut_blue_ice_stairs": "Blue Ice Brick Stairs",
+  "block.sensible_inv_tweaks.cut_blue_ice_slab": "Blue Ice Brick Slab",
+  "block.sensible_inv_tweaks.cut_blue_ice_wall": "Blue Ice Brick Wall",
+  "block.sensible_inv_tweaks.chiseled_blue_ice": "Chiseled Blue Ice",
 
   "block.sensible_inv_tweaks.ochre_redstone_lamp": "Ochre Redstone Lamp",
   "block.sensible_inv_tweaks.pearlescent_redstone_lamp": "Pearlescent Redstone Lamp",

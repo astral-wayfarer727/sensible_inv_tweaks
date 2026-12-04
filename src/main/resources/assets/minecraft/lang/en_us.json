@@ -1,4 +1,8 @@
 {
   "replace": false,
-  "block.minecraft.iron_chain": "Steel Chain"
+  "block.minecraft.iron_chain": "Steel Chain",
+
+  "item.minecraft.rabbit_hide": "Leather Scrap",
+  "item.minecraft.ghast_tear": "Spectral Tear",
+  "item.minecraft.phantom_membrane": "Spectral Membrane"
 }

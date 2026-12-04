@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:leather",
+    "sensible_inv_tweaks:ectoplasm"
+  ],
+  "result": {
+    "id": "minecraft:phantom_membrane",
+    "count": 2
+  }
+}
