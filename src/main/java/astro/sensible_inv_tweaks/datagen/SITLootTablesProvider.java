@@ -34,6 +34,12 @@ public class SITLootTablesProvider extends FabricBlockLootTableProvider {
         addDrop(ModBlocks.STEEL_TILE_WALL);
         addDrop(ModBlocks.STEEL_TILE_SLAB, slabDrops(ModBlocks.STEEL_TILE_SLAB));
 
+        addDrop(ModBlocks.LAPIS_BRICKS);
+        addDrop(ModBlocks.CHISELED_LAPIS);
+        addDrop(ModBlocks.LAPIS_BRICK_STAIRS);
+        addDrop(ModBlocks.LAPIS_BRICK_WALL);
+        addDrop(ModBlocks.LAPIS_BRICK_SLAB, slabDrops(ModBlocks.LAPIS_BRICK_SLAB));
+
         addDrop(ModBlocks.IRON_BRICKS);
         addDrop(ModBlocks.CHISELED_IRON_BRICKS);
         addDrop(ModBlocks.IRON_BRICK_STAIRS);
@@ -64,6 +70,10 @@ public class SITLootTablesProvider extends FabricBlockLootTableProvider {
         addDrop(ModBlocks.NETHERITE_BRICK_WALL);
         addDrop(ModBlocks.NETHERITE_BRICK_SLAB, slabDrops(ModBlocks.NETHERITE_BRICK_SLAB));
 
+        addDrop(ModBlocks.QUARTZ_BRICK_STAIRS);
+        addDrop(ModBlocks.QUARTZ_BRICK_WALL);
+        addDrop(ModBlocks.QUARTZ_BRICK_SLAB, slabDrops(ModBlocks.QUARTZ_BRICK_SLAB));
+
         addDrop(ModBlocks.POLISHED_COBBLESTONE);
         addDrop(ModBlocks.POLISHED_COBBLESTONE_STAIRS);
         addDrop(ModBlocks.POLISHED_COBBLESTONE_WALL);
@@ -82,14 +92,18 @@ public class SITLootTablesProvider extends FabricBlockLootTableProvider {
         addDrop(ModBlocks.POTATO_SACK);
         addDrop(ModBlocks.PUMPKIN_SEED_SACK);
 
+        addDrop(ModBlocks.PACKED_SNOW);
+        addDrop(ModBlocks.PACKED_SNOW_STAIRS);
+        addDrop(ModBlocks.PACKED_SNOW_SLAB, slabDrops(ModBlocks.PACKED_SNOW_SLAB));
+        addDrop(ModBlocks.PACKED_SNOW_WALL);
         addDrop(ModBlocks.CUT_PACKED_ICE);
         addDrop(ModBlocks.CUT_PACKED_ICE_STAIRS);
-        addDrop(ModBlocks.CUT_PACKED_ICE_SLAB);
+        addDrop(ModBlocks.CUT_PACKED_ICE_SLAB, slabDrops(ModBlocks.CUT_PACKED_ICE_SLAB));
         addDrop(ModBlocks.CUT_PACKED_ICE_WALL);
         addDrop(ModBlocks.CHISELED_PACKED_ICE);
         addDrop(ModBlocks.CUT_BLUE_ICE);
         addDrop(ModBlocks.CUT_BLUE_ICE_STAIRS);
-        addDrop(ModBlocks.CUT_BLUE_ICE_SLAB);
+        addDrop(ModBlocks.CUT_BLUE_ICE_SLAB, slabDrops(ModBlocks.CUT_BLUE_ICE_SLAB));
         addDrop(ModBlocks.CUT_BLUE_ICE_WALL);
         addDrop(ModBlocks.CHISELED_BLUE_ICE);
     }

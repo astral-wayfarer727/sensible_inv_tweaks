@@ -11,12 +11,20 @@
     "sensible_inv_tweaks:steel_door",
     "sensible_inv_tweaks:steel_trapdoor",
     "sensible_inv_tweaks:lapis_bricks",
+    "sensible_inv_tweaks:lapis_brick_stairs",
+    "sensible_inv_tweaks:lapis_brick_slab",
+    "sensible_inv_tweaks:lapis_brick_wall",
     "sensible_inv_tweaks:lapis_stairs",
     "sensible_inv_tweaks:lapis_slab",
+    "sensible_inv_tweaks:lapis_wall",
     "sensible_inv_tweaks:lapis_pillar",
     "sensible_inv_tweaks:smooth_lapis",
     "sensible_inv_tweaks:smooth_lapis_stairs",
     "sensible_inv_tweaks:smooth_lapis_slab",
-    "sensible_inv_tweaks:chiseled_lapis"
+    "sensible_inv_tweaks:smooth_lapis_wall",
+    "sensible_inv_tweaks:chiseled_lapis",
+    "sensible_inv_tweaks:quartz_brick_stairs",
+    "sensible_inv_tweaks:quartz_brick_slab",
+    "sensible_inv_tweaks:quartz_brick_wall"
   ]
 }

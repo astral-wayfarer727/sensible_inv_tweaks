@@ -77,14 +77,21 @@ public class ModBlocks {
             Block.Settings.copy(LAPIS_BLOCK));
     public static SlabBlock LAPIS_SLAB = (SlabBlock) register("lapis_slab",
             SlabBlock::new, Block.Settings.copy(LAPIS_BLOCK));
+    public static WallBlock LAPIS_WALL = (WallBlock) register("lapis_wall",
+            WallBlock::new, Block.Settings.copy(LAPIS_BLOCK));
     public static Block CHISELED_LAPIS = register("chiseled_lapis",
             Block::new, AbstractBlock.Settings.copy(LAPIS_BLOCK));
     public static Block LAPIS_BRICKS = register("lapis_bricks",
             Block::new, AbstractBlock.Settings.copy(LAPIS_BLOCK));
+    public static Block LAPIS_BRICK_STAIRS = register("lapis_brick_stairs",
+            settings -> new StairsBlock(LAPIS_BRICKS.getDefaultState(), settings),
+            Block.Settings.copy(LAPIS_BRICKS));
+    public static SlabBlock LAPIS_BRICK_SLAB = (SlabBlock) register("lapis_brick_slab",
+            SlabBlock::new, Block.Settings.copy(LAPIS_BRICKS));
+    public static WallBlock LAPIS_BRICK_WALL = (WallBlock) register("lapis_brick_wall",
+            WallBlock::new, Block.Settings.copy(LAPIS_BRICKS));
     public static Block LAPIS_PILLAR = register("lapis_pillar",
             PillarBlock::new, AbstractBlock.Settings.copy(LAPIS_BLOCK));
-
-    //Smooth Lapis
     public static Block SMOOTH_LAPIS = register("smooth_lapis",
             Block::new, AbstractBlock.Settings.copy(LAPIS_BLOCK));
     public static Block SMOOTH_LAPIS_STAIRS = register("smooth_lapis_stairs",
@@ -92,6 +99,8 @@ public class ModBlocks {
             Block.Settings.copy(SMOOTH_LAPIS));
     public static SlabBlock SMOOTH_LAPIS_SLAB = (SlabBlock) register("smooth_lapis_slab",
             SlabBlock::new, Block.Settings.copy(SMOOTH_LAPIS));
+    public static WallBlock SMOOTH_LAPIS_WALL = (WallBlock) register("smooth_lapis_wall",
+            WallBlock::new, Block.Settings.copy(SMOOTH_LAPIS));
 
     //Metal Decoration Blocks
     public static Block CHISELED_IRON_BRICKS = register("chiseled_iron_bricks",
@@ -266,6 +275,15 @@ public class ModBlocks {
             AbstractBlock.Settings.create().noCollision().breakInstantly().luminance(state -> state.get(Properties.WATERLOGGED) ? 14 : 0).sounds(BlockSoundGroup.SLIME).pistonBehavior(PistonBehavior.DESTROY)
     );
 
+
+    public static Block QUARTZ_BRICK_STAIRS = register("quartz_brick_stairs",
+            settings -> new StairsBlock(QUARTZ_BRICKS.getDefaultState(), settings),
+            Block.Settings.copy(QUARTZ_BRICKS));
+    public static SlabBlock QUARTZ_BRICK_SLAB = (SlabBlock) register("quartz_brick_slab",
+            SlabBlock::new, Block.Settings.copy(QUARTZ_BRICKS));
+    public static WallBlock QUARTZ_BRICK_WALL = (WallBlock) register("quartz_brick_wall",
+            WallBlock::new, Block.Settings.copy(QUARTZ_BRICKS));
+
     public static void registerBlocks() {
         SensibleInventoryTweaks.LOGGER.info("Registering Blocks for " + SensibleInventoryTweaks.MOD_ID);
 
@@ -283,12 +301,17 @@ public class ModBlocks {
 
             entries.addAfter(Blocks.LAPIS_BLOCK, ModBlocks.LAPIS_STAIRS);
             entries.addAfter(ModBlocks.LAPIS_STAIRS, ModBlocks.LAPIS_SLAB);
-            entries.addAfter(ModBlocks.LAPIS_SLAB, ModBlocks.CHISELED_LAPIS);
+            entries.addAfter(ModBlocks.LAPIS_SLAB, ModBlocks.LAPIS_WALL);
+            entries.addAfter(ModBlocks.LAPIS_WALL, ModBlocks.CHISELED_LAPIS);
             entries.addAfter(ModBlocks.CHISELED_LAPIS, ModBlocks.LAPIS_BRICKS);
-            entries.addAfter(ModBlocks.LAPIS_BRICKS, ModBlocks.LAPIS_PILLAR);
+            entries.addAfter(ModBlocks.LAPIS_BRICKS, ModBlocks.LAPIS_BRICK_STAIRS);
+            entries.addAfter(ModBlocks.LAPIS_BRICK_STAIRS, ModBlocks.LAPIS_BRICK_SLAB);
+            entries.addAfter(ModBlocks.LAPIS_BRICK_SLAB, ModBlocks.LAPIS_BRICK_WALL);
+            entries.addAfter(ModBlocks.LAPIS_BRICK_WALL, ModBlocks.LAPIS_PILLAR);
             entries.addAfter(ModBlocks.LAPIS_PILLAR, ModBlocks.SMOOTH_LAPIS);
             entries.addAfter(ModBlocks.SMOOTH_LAPIS, ModBlocks.SMOOTH_LAPIS_STAIRS);
             entries.addAfter(ModBlocks.SMOOTH_LAPIS_STAIRS, ModBlocks.SMOOTH_LAPIS_SLAB);
+            entries.addAfter(ModBlocks.SMOOTH_LAPIS_SLAB, ModBlocks.SMOOTH_LAPIS_WALL);
 
             entries.addAfter(Blocks.IRON_BLOCK, ModBlocks.IRON_BRICKS);
             entries.addAfter(ModBlocks.IRON_BRICKS, ModBlocks.IRON_BRICK_STAIRS);
@@ -341,6 +364,10 @@ public class ModBlocks {
             entries.addAfter(ModBlocks.CUT_BLUE_ICE_STAIRS, ModBlocks.CUT_BLUE_ICE_SLAB);
             entries.addAfter(ModBlocks.CUT_BLUE_ICE_SLAB, ModBlocks.CUT_BLUE_ICE_WALL);
             entries.addAfter(ModBlocks.CUT_BLUE_ICE_WALL, ModBlocks.CHISELED_BLUE_ICE);
+
+            entries.addAfter(Blocks.QUARTZ_BRICKS, ModBlocks.QUARTZ_BRICK_STAIRS);
+            entries.addAfter(ModBlocks.QUARTZ_BRICK_STAIRS, ModBlocks.QUARTZ_BRICK_SLAB);
+            entries.addAfter(ModBlocks.QUARTZ_BRICK_SLAB, ModBlocks.QUARTZ_BRICK_WALL);
         });
         ItemGroupEvents.modifyEntriesEvent(ItemGroups.FUNCTIONAL).register(entries -> {
             entries.addAfter(Blocks.PEARLESCENT_FROGLIGHT, ModBlocks.BLAZE_PILLAR);

@@ -29,13 +29,20 @@ public class SensibleInventoryModelProvider extends FabricModelProvider {
         BlockStateModelGenerator.BlockTexturePool lapisBlockExtrasPool = blockStateModelGenerator.registerCubeAllModelTexturePool(Blocks.LAPIS_BLOCK);
         lapisBlockExtrasPool.stairs(ModBlocks.LAPIS_STAIRS);
         lapisBlockExtrasPool.slab(ModBlocks.LAPIS_SLAB);
+        lapisBlockExtrasPool.wall(ModBlocks.LAPIS_WALL);
         blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.CHISELED_LAPIS);
-        blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.LAPIS_BRICKS);
+
+        //Lapis Bricks
+        BlockStateModelGenerator.BlockTexturePool lapisBrickPool = blockStateModelGenerator.registerCubeAllModelTexturePool(ModBlocks.LAPIS_BRICKS);
+        lapisBrickPool.stairs(ModBlocks.LAPIS_BRICK_STAIRS);
+        lapisBrickPool.slab(ModBlocks.LAPIS_BRICK_SLAB);
+        lapisBrickPool.wall(ModBlocks.LAPIS_BRICK_WALL);
 
         //Smooth Lapis
         BlockStateModelGenerator.BlockTexturePool smoothLapisPool = blockStateModelGenerator.registerCubeAllModelTexturePool(ModBlocks.SMOOTH_LAPIS);
         smoothLapisPool.stairs(ModBlocks.SMOOTH_LAPIS_STAIRS);
         smoothLapisPool.slab(ModBlocks.SMOOTH_LAPIS_SLAB);
+        smoothLapisPool.wall(ModBlocks.SMOOTH_LAPIS_WALL);
 
         //Polished Cobblestone
         BlockStateModelGenerator.BlockTexturePool polishedCobblePool = blockStateModelGenerator.registerCubeAllModelTexturePool(ModBlocks.POLISHED_COBBLESTONE);
@@ -82,6 +89,12 @@ public class SensibleInventoryModelProvider extends FabricModelProvider {
         netheriteBrickPool.slab(ModBlocks.NETHERITE_BRICK_SLAB);
         netheriteBrickPool.wall(ModBlocks.NETHERITE_BRICK_WALL);
         blockStateModelGenerator.registerSimpleCubeAll(ModBlocks.CHISELED_NETHERITE_BRICKS);
+
+        //Quartz Bricks
+        BlockStateModelGenerator.BlockTexturePool quartzBrickPool = blockStateModelGenerator.registerCubeAllModelTexturePool(Blocks.QUARTZ_BRICKS);
+        quartzBrickPool.stairs(ModBlocks.QUARTZ_BRICK_STAIRS);
+        quartzBrickPool.slab(ModBlocks.QUARTZ_BRICK_SLAB);
+        quartzBrickPool.wall(ModBlocks.QUARTZ_BRICK_WALL);
 
         //Snow and Ice related blocks
         BlockStateModelGenerator.BlockTexturePool packedSnowPool = blockStateModelGenerator.registerCubeAllModelTexturePool(ModBlocks.PACKED_SNOW);
